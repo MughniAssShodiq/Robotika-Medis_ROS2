@@ -1,0 +1,8 @@
+source;ros_domain_id.txt
+source;share\med_endo_teleop\hook\pythonpath.ps1
+source;share\med_endo_teleop\hook\pythonpath.bat
+source;share\med_endo_teleop\hook\pythonpath.dsv
+source;ros_domain_id.txt
+source;share\med_endo_teleop\hook\ament_prefix_path.ps1
+source;share\med_endo_teleop\hook\ament_prefix_path.bat
+source;share\med_endo_teleop\hook\ament_prefix_path.dsv

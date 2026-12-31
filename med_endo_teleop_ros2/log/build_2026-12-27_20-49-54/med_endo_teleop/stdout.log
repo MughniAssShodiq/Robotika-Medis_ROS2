@@ -1,0 +1,46 @@
+running egg_info
+creating ..\..\build\med_endo_teleop\med_endo_teleop.egg-info
+writing ..\..\build\med_endo_teleop\med_endo_teleop.egg-info\PKG-INFO
+writing dependency_links to ..\..\build\med_endo_teleop\med_endo_teleop.egg-info\dependency_links.txt
+writing entry points to ..\..\build\med_endo_teleop\med_endo_teleop.egg-info\entry_points.txt
+writing requirements to ..\..\build\med_endo_teleop\med_endo_teleop.egg-info\requires.txt
+writing top-level names to ..\..\build\med_endo_teleop\med_endo_teleop.egg-info\top_level.txt
+writing manifest file '..\..\build\med_endo_teleop\med_endo_teleop.egg-info\SOURCES.txt'
+reading manifest file '..\..\build\med_endo_teleop\med_endo_teleop.egg-info\SOURCES.txt'
+writing manifest file '..\..\build\med_endo_teleop\med_endo_teleop.egg-info\SOURCES.txt'
+running build
+running build_py
+creating C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build
+creating C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib
+creating C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib\med_endo_teleop
+copying med_endo_teleop\endo_actuator_node.py -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib\med_endo_teleop
+copying med_endo_teleop\safety_controller.py -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib\med_endo_teleop
+copying med_endo_teleop\surgeon_console_node.py -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib\med_endo_teleop
+copying med_endo_teleop\__init__.py -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib\med_endo_teleop
+running install
+running install_lib
+creating C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop
+copying C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib\med_endo_teleop\endo_actuator_node.py -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop
+copying C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib\med_endo_teleop\safety_controller.py -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop
+copying C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib\med_endo_teleop\surgeon_console_node.py -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop
+copying C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib\med_endo_teleop\__init__.py -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop
+byte-compiling C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop\endo_actuator_node.py to endo_actuator_node.cpython-312.pyc
+byte-compiling C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop\safety_controller.py to safety_controller.cpython-312.pyc
+byte-compiling C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop\surgeon_console_node.py to surgeon_console_node.cpython-312.pyc
+byte-compiling C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop\__init__.py to __init__.cpython-312.pyc
+running install_data
+creating C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\share\ament_index
+creating C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\share\ament_index\resource_index
+creating C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\share\ament_index\resource_index\packages
+copying resource\med_endo_teleop -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\share\ament_index\resource_index\packages
+copying package.xml -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\share\med_endo_teleop
+creating C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\share\med_endo_teleop\launch
+copying launch\endo_teleop.launch.py -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\share\med_endo_teleop\launch
+running install_egg_info
+Copying ..\..\build\med_endo_teleop\med_endo_teleop.egg-info to C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop-1.0.0-py3.12.egg-info
+running install_scripts
+Installing endo_actuator-script.py script to C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\lib\med_endo_teleop
+Installing endo_actuator.exe script to C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\lib\med_endo_teleop
+Installing surgeon_console-script.py script to C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\lib\med_endo_teleop
+Installing surgeon_console.exe script to C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\lib\med_endo_teleop
+writing list of installed files to 'C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\install.log'

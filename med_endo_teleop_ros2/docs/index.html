@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EndoTeleop-ROS2 — Dokumentasi UAS Robotika Medis ITERA</title>
+  <meta name="description" content="Dokumentasi Sistem Cerdas Teleoperasi Robot Bedah / Endoskopi berbasis ROS 2 dengan Virtual Fixture Safety. UAS BM25-41203 Robotika Medis Teknik Biomedis ITERA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <a href="#top" class="brand">
+      <div class="brand-icon">R2</div>
+      <div class="brand-text">
+        <strong>EndoTeleop-ROS2</strong>
+        <span>BM25-41203 Robotika Medis • Teknik Biomedis ITERA</span>
+      </div>
+    </a>
+
+    <div class="topbar-actions">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="search" id="quickSearch" class="search-input" placeholder="Cari section / troubleshoot..." aria-label="Cari dokumentasi">
+      </div>
+      <button class="btn-icon" id="themeToggle" type="button">☾ Dark</button>
+      <button class="btn-icon menu-toggle" id="menuToggle" type="button">☰ Menu</button>
+    </div>
+  </header>
+
+  <div class="layout" id="top">
+    <!-- Sticky Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="nav-group-title">Daftar Isi Dokumentasi</div>
+      <nav>
+        <a href="#profil" class="nav-link"><span class="nav-num">1</span>Profil Kelompok</a>
+        <a href="#pendahuluan" class="nav-link"><span class="nav-num">2</span>Pendahuluan &amp; Konsep</a>
+        <a href="#arsitektur" class="nav-link"><span class="nav-num">3</span>Arsitektur &amp; Demo Live</a>
+        <a href="#langkah" class="nav-link"><span class="nav-num">4</span>Langkah Pembuatan Sistem</a>
+        <a href="#tree" class="nav-link"><span class="nav-num">5</span>Tree Folder Package</a>
+        <a href="#rqt" class="nav-link"><span class="nav-num">6</span>Tampilan RQT Graph</a>
+        <a href="#troubleshooting" class="nav-link"><span class="nav-num">7</span>Kendala &amp; Troubleshooting</a>
+      </nav>
+
+      <div class="sidebar-card">
+        <strong>Spesifikasi Sistem</strong>
+        <div>Package: <code>med_endo_teleop</code></div>
+        <div>ROS 2: Lyrical Luth (LTS)</div>
+        <div>Input: Keyboard Konsol Bedah</div>
+        <div>Output: Turtlesim + Layar Monitor</div>
+      </div>
+    </aside>
+
+    <!-- Main Documentation Content -->
+    <main class="content">
+      <!-- Hero Banner -->
+      <section class="hero">
+        <div class="hero-badges">
+          <span class="badge badge-glass">UAS BM25-41203 Robotika Medis</span>
+          <span class="badge badge-glass">ROS 2 Lyrical Luth</span>
+          <span class="badge badge-glass">Virtual Fixture Safety</span>
+        </div>
+        <h1>Sistem Cerdas Teleoperasi Robot Bedah / Endoskopi Berbasis ROS 2</h1>
+        <p>
+          Dokumentasi lengkap perancangan, instalasi, implementasi node <em>Publisher–Subscriber</em>,
+          mekanisme pengaman <em>Active Constraints (Virtual Fixture)</em>, visualisasi <code>rqt_graph</code>,
+          serta catatan troubleshooting untuk package <code>med_endo_teleop</code>.
+        </p>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <span>Program Studi</span>
+            <strong>Teknik Biomedis — ITERA</strong>
+          </div>
+          <div class="hero-meta-item">
+            <span>Dosen Penguji</span>
+            <strong>Amir Faisal, Ph.D. • Ir. Yusuf Maulana, M.Sc. • M. Wildan Gifari, Ph.D.</strong>
+          </div>
+          <div class="hero-meta-item">
+            <span>Target Deadline</span>
+            <strong>31 Desember 2026, 20.00 WIB</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 1: PROFIL ANGGOTA KELOMPOK -->
+      <section class="doc-section" id="profil">
+        <div class="section-header">
+          <span class="section-tag">BAGIAN 01</span>
+          <h2>Profil Anggota Kelompok</h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="card member-card">
+            <div class="avatar">MA</div>
+            <div class="member-name">M. Mughni Ass Shodiq</div>
+            <div class="member-nim">NIM: 123430059</div>
+            <div class="member-role">Arsitek Sistem ROS 2 &amp; Node Publisher (<code>surgeon_console_node</code>)</div>
+          </div>
+          <div class="card member-card">
+            <div class="avatar">FI</div>
+            <div class="member-name">Fauzan Ihsan Rahardian</div>
+            <div class="member-nim">NIM: 123430035</div>
+            <div class="member-role">Pengembang Node Subscriber &amp; Virtual Fixture (<code>endo_actuator_node</code>)</div>
+          </div>
+          <div class="card member-card">
+            <div class="avatar">EL</div>
+            <div class="member-name">Ezekiel Locano Yovada</div>
+            <div class="member-nim">NIM: 123430019</div>
+            <div class="member-role">Integrasi Simulasi Turtlesim, Pengujian, Troubleshooting &amp; Dokumentasi Web</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: PENDAHULUAN -->
+      <section class="doc-section" id="pendahuluan">
+        <div class="section-header">
+          <span class="section-tag">BAGIAN 02</span>
+          <h2>Pendahuluan &amp; Pengenalan Proyek</h2>
+        </div>
+
+        <p>
+          Perkembangan <strong>Robotika Medis</strong> modern—seperti sistem bedah invasif minimal
+          (<em>Minimally Invasive Surgery</em> / MIS) dan robot endoskopi teleoperasi (contohnya
+          sistem <em>da Vinci Surgical System</em>)—menuntut komunikasi antar-subsistem yang modular,
+          real-time, dan memiliki lapisan pengaman aktif untuk mencegah cedera jaringan pasien.
+        </p>
+        <p>
+          Pada proyek UAS ini, kami membangun package ROS 2 bernama <code>med_endo_teleop</code> yang
+          mensimulasikan arsitektur <strong>Teleoperasi Robot Endoskopi</strong> secara menyeluruh:
+          operator (dokter bedah) mengendalikan gerak ujung endoskopi menggunakan <strong>keyboard</strong>
+          pada node <em>Publisher</em>, lalu perintah tersebut dievaluasi secara cerdas oleh node
+          <em>Subscriber &amp; Safety Controller</em> sebelum dikirimkan ke output <strong>Turtlesim</strong>
+          dan <strong>Layar Monitor Telemetri Bedah</strong>.
+        </p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>🎯 Kesesuaian Spesifikasi Tugas</h3>
+            <ul>
+              <li><strong>Minimal 2 Node ROS 2:</strong> <code>/surgeon_console_node</code> (Publisher) dan <code>/endo_actuator_node</code> (Subscriber &amp; Safety Controller).</li>
+              <li><strong>Input Device:</strong> Keyboard konsol bedah (<code>W/A/S/D/Q/E</code>, mode skala presisi <code>1/2/3</code>, dan <code>SPACE</code> untuk <em>Emergency Stop</em>).</li>
+              <li><strong>Output Device Ganda:</strong> Simulator <code>turtlesim</code> (gerak + perubahan warna jejak otomatis) dan <strong>Layar Monitor Telemetri Real-Time</strong> di terminal.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>🧠 Kecerdasan Medis: Virtual Fixture</h3>
+            <ul>
+              <li><strong>Zona Aman (<code>1.5 ≤ X, Y ≤ 9.5</code>):</strong> Endoskopi bergerak normal sesuai skala presisi (<em>Micro 0.4x</em>, <em>Standard 1.0x</em>, <em>Rapid 1.8x</em>).</li>
+              <li><strong>Zona Peringatan (jarak &lt; 0.7 unit):</strong> Kecepatan diredam otomatis <strong>50%</strong> dan warna lintasan berubah kuning.</li>
+              <li><strong>Batas Dinding Organ (<em>Active Constraint</em>):</strong> Gerak menuju dinding organ diblokir otomatis (<em>clamped</em>), tetapi dokter tetap dapat memutar atau mundur menjauhi dinding.</li>
+              <li><strong>Emergency Stop:</strong> Mengunci seluruh aktuator seketika dan mengubah jejak menjadi merah.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: ARSITEKTUR & LIVE DEMO -->
+      <section class="doc-section" id="arsitektur">
+        <div class="section-header">
+          <span class="section-tag">BAGIAN 03</span>
+          <h2>Arsitektur Sistem &amp; Simulasi Interaktif</h2>
+        </div>
+
+        <div class="figure-card">
+          <img src="assets/system_architecture.svg" alt="Arsitektur Sistem Teleoperasi Endoskopi ROS 2" class="zoomable">
+          <div class="figure-caption">
+            Gambar 1. Arsitektur komunikasi <em>closed-loop</em> ROS 2 pada package <code>med_endo_teleop</code> (klik gambar untuk memperbesar).
+          </div>
+        </div>
+
+        <h3>🔬 Coba Simulasi Teleoperasi &amp; Virtual Fixture (Langsung dengan Keyboard!)</h3>
+        <p>
+          Simulator di bawah ini menjalankan algoritma <code>evaluate_virtual_fixture()</code> yang identik dengan package ROS 2 <code>med_endo_teleop</code>.
+          Anda dapat mengendalikan ujung endoskopi <strong>langsung menggunakan keyboard fisik</strong> (<code>W/A/S/D/Q/E</code>, mode <code>1/2/3</code>, <code>SPACE</code> untuk E-Stop, <code>K</code> hapus jejak, <code>R</code> reset) maupun dengan klik tombol di layar, sambil melihat simulasi aliran pesan <strong>Publisher → Topik → Subscriber</strong> secara real-time!
+        </p>
+
+        <div class="kbd-status-bar">
+          <div>
+            <span class="badge badge-teal" id="kbdBadge">⌨️ Kontrol Keyboard: AKTIF</span>
+            <span class="kbd-hint">Tekan <code>W A S D Q E</code> (gerak), <code>1 2 3</code> (mode), <code>SPACE</code> (E-Stop), <code>K</code> (clear), <code>R</code> (reset)</span>
+          </div>
+          <button class="ctrl-btn" id="toggleKbdBtn" type="button" style="padding:6px 12px;">Nonaktifkan Keyboard</button>
+        </div>
+
+        <div class="sim-grid">
+          <div class="sim-canvas-wrap">
+            <canvas id="endoCanvas" width="440" height="440"></canvas>
+          </div>
+          <div class="sim-controls">
+            <div class="sim-telemetry" id="simTelemetry">Memuat telemetri...</div>
+
+            <div class="dpad">
+              <button class="ctrl-btn" data-key="q" data-sim-move="1.0,1.0" type="button">↖ Q (Kurva Kiri)</button>
+              <button class="ctrl-btn" data-key="w" data-sim-move="1.5,0" type="button">⬆ W (Maju)</button>
+              <button class="ctrl-btn" data-key="e" data-sim-move="1.0,-1.0" type="button">↗ E (Kurva Kanan)</button>
+              <button class="ctrl-btn" data-key="a" data-sim-move="0,1.5" type="button">↺ A (Putar Kiri)</button>
+              <button class="ctrl-btn" data-key="s" data-sim-move="-1.5,0" type="button">⬇ S (Mundur)</button>
+              <button class="ctrl-btn" data-key="d" data-sim-move="0,-1.5" type="button">↻ D (Putar Kanan)</button>
+            </div>
+
+            <div class="dpad">
+              <button class="ctrl-btn" data-key="1" data-sim-mode="MICRO" type="button">1: Micro 0.4x</button>
+              <button class="ctrl-btn active-mode" data-key="2" data-sim-mode="STANDARD" type="button">2: Standard 1.0x</button>
+              <button class="ctrl-btn" data-key="3" data-sim-mode="RAPID" type="button">3: Rapid 1.8x</button>
+            </div>
+
+            <div class="dpad">
+              <button class="ctrl-btn estop-btn" data-key=" " id="simEstop" type="button">🛑 E-Stop [SPACE]</button>
+              <button class="ctrl-btn" data-key="k" id="simClear" type="button">🧹 Hapus Jejak [K]</button>
+              <button class="ctrl-btn" data-key="r" id="simReset" type="button">🔄 Reset [R]</button>
+            </div>
+
+            <div class="sim-pubsub-log" id="simPubSubLog">
+              <div class="log-title">📡 Simulasi Aliran Pesan ROS 2 (Publisher ↔ Subscriber)</div>
+              <div class="log-line pub-line">[PUB] /surgeon_console_node → /endo_teleop/command : (menunggu input keyboard...)</div>
+              <div class="log-line sub-line">[SUB] /endo_actuator_node → /turtle1/cmd_vel : Twist(linear.x=0.00, angular.z=0.00)</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: LANGKAH PEMBUATAN SISTEM -->
+      <section class="doc-section" id="langkah">
+        <div class="section-header">
+          <span class="section-tag">BAGIAN 04</span>
+          <h2>Langkah-Langkah Pembuatan Sistem (Hardware &amp; Software)</h2>
+        </div>
+
+        <h3>A. Spesifikasi Kebutuhan Hardware &amp; Software</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kategori</th>
+                <th>Komponen</th>
+                <th>Spesifikasi &amp; Peran dalam Sistem</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="badge badge-teal">Hardware</span></td>
+                <td>PC / Laptop Operator</td>
+                <td>Minimal RAM 8 GB, CPU x86_64, menjalankan Windows 11/10 (dengan WSL2) atau Ubuntu Linux native.</td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-teal">Hardware</span></td>
+                <td>Keyboard (Input Device)</td>
+                <td>Berperan sebagai <em>Surgeon Control Console</em> untuk input arah, mode presisi bedah, dan tombol <em>Emergency Stop</em>.</td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-teal">Hardware</span></td>
+                <td>Layar Monitor (Output Device)</td>
+                <td>Menampilkan jendela simulasi visual endoskopi (<code>turtlesim</code>), <em>Telemetry Dashboard</em> terminal, dan <code>rqt_graph</code>.</td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-blue">Software</span></td>
+                <td>OS &amp; Distro ROS 2</td>
+                <td>Ubuntu 26.04 LTS (native / WSL2 dengan WSLg) + <strong>ROS 2 Lyrical Luth Desktop</strong> (kompatibel juga dengan ROS 2 Humble/Jazzy).</td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-blue">Software</span></td>
+                <td>Tools &amp; Dependensi</td>
+                <td>Python 3.12+, <code>rclpy</code>, <code>std_msgs</code>, <code>geometry_msgs</code>, <code>turtlesim</code>, <code>rqt_graph</code>, <code>ros-dev-tools</code> (<code>colcon</code>), <code>tree</code>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- STEP 1 -->
+        <div class="step-card">
+          <div class="step-head">
+            <div class="step-num">1</div>
+            <h3>Instalasi Ubuntu 26.04 (WSL2) &amp; ROS 2 Lyrical Luth</h3>
+          </div>
+          <p>
+            Jika Anda menggunakan Windows 10/11 dan belum memiliki Ubuntu 26.04, buka <strong>PowerShell (Run as Administrator)</strong> lalu instal WSL2 Ubuntu 26.04:
+          </p>
+          <div class="code-block">
+            <div class="code-header"><span>PowerShell (Windows Admin)</span><button class="copy-btn" type="button">Salin</button></div>
+            <pre>wsl --install -d Ubuntu-26.04
+wsl --update</pre>
+          </div>
+          <p>
+            Setelah restart dan masuk ke terminal <strong>Ubuntu 26.04</strong>, lakukan instalasi <strong>ROS 2 Lyrical Luth</strong> lengkap beserta <code>ros-dev-tools</code> (<code>colcon</code>), <code>turtlesim</code>, <code>rqt_graph</code>, dan <code>tree</code> (atau cukup jalankan skrip otomatis <code>bash scripts/install_ros2_lyrical.sh</code>):
+          </p>
+          <div class="code-block">
+            <div class="code-header"><span>Ubuntu 26.04 / WSL2 — Terminal</span><button class="copy-btn" type="button">Salin</button></div>
+            <pre># 1. Konfigurasi locale UTF-8 &amp; aktifkan repositori universe
+sudo apt update &amp;&amp; sudo apt install -y locales software-properties-common curl
+sudo locale-gen en_US en_US.UTF-8
+sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+sudo add-apt-repository -y universe
+
+# 2. Tambahkan repositori resmi ROS 2 via ros2-apt-source
+ROS_APT_SOURCE_VERSION=$(curl -s https://api.github.com/repos/ros-infrastructure/ros-apt-source/releases/latest | grep -F "tag_name" | awk -F\" '{print $4}')
+curl -L -o /tmp/ros2-apt-source.deb \
+  "https://github.com/ros-infrastructure/ros-apt-source/releases/download/${ROS_APT_SOURCE_VERSION}/ros2-apt-source_${ROS_APT_SOURCE_VERSION}.$(. /etc/os-release &amp;&amp; echo ${UBUNTU_CODENAME:-${VERSION_CODENAME}})_all.deb"
+sudo dpkg -i /tmp/ros2-apt-source.deb
+
+# 3. Instal ROS 2 Lyrical Desktop, Dev Tools (Colcon), Turtlesim, RQT Graph, dan Tree
+sudo apt update &amp;&amp; sudo apt upgrade -y
+sudo apt install -y ros-lyrical-desktop ros-dev-tools \
+  ros-lyrical-turtlesim ros-lyrical-rqt-graph tree
+
+# 4. Aktifkan environment ROS 2 Lyrical otomatis setiap buka terminal
+echo "source /opt/ros/lyrical/setup.bash" &gt;&gt; ~/.bashrc
+source ~/.bashrc
+
+# 5. Verifikasi instalasi
+ros2 --help</pre>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="step-card">
+          <div class="step-head">
+            <div class="step-num">2</div>
+            <h3>Menyiapkan Workspace &amp; Membuat Package ROS 2</h3>
+          </div>
+          <p>
+            Buat direktori workspace ROS 2 dan generate package bertipe <code>ament_python</code> bernama <code>med_endo_teleop</code> dengan seluruh dependensi yang diperlukan:
+          </p>
+          <div class="code-block">
+            <div class="code-header"><span>Ubuntu / WSL2 — Membuat Package</span><button class="copy-btn" type="button">Salin</button></div>
+            <pre>mkdir -p ~/med_endo_teleop_ros2/src
+cd ~/med_endo_teleop_ros2/src
+
+ros2 pkg create --build-type ament_python med_endo_teleop \
+  --dependencies rclpy std_msgs geometry_msgs turtlesim
+
+# Buat folder launch untuk menjalankan simulator dan subscriber bersamaan
+mkdir -p med_endo_teleop/launch</pre>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="step-card">
+          <div class="step-head">
+            <div class="step-num">3</div>
+            <h3>Implementasi Kode Node Publisher, Subscriber, Safety Controller &amp; Launch</h3>
+          </div>
+          <p>
+            Pilih tab file di bawah ini untuk melihat atau menyalin kode lengkap setiap modul pada package <code>med_endo_teleop</code>:
+          </p>
+
+          <div class="code-tabs-wrapper">
+            <div class="tabs">
+              <button class="tab-btn active" data-tab="tab-pub" type="button">surgeon_console_node.py</button>
+              <button class="tab-btn" data-tab="tab-sub" type="button">endo_actuator_node.py</button>
+              <button class="tab-btn" data-tab="tab-safe" type="button">safety_controller.py</button>
+              <button class="tab-btn" data-tab="tab-launch" type="button">endo_teleop.launch.py</button>
+              <button class="tab-btn" data-tab="tab-setup" type="button">setup.py</button>
+            </div>
+
+            <!-- Tab 1: Publisher -->
+            <div class="tab-panel active" id="tab-pub">
+              <div class="code-block">
+                <div class="code-header"><span>src/med_endo_teleop/med_endo_teleop/surgeon_console_node.py (Node Publisher)</span><button class="copy-btn" type="button">Salin</button></div>
+                <pre>import select, sys, termios, tty
+import rclpy
+from rclpy.node import Node
+from std_msgs.msg import String
+from med_endo_teleop.safety_controller import (
+    SURGICAL_MODES, TeleopCommand, key_to_base_velocity
+)
+
+class SurgeonConsoleNode(Node):
+    """Node Publisher yang membaca input keyboard untuk teleoperasi bedah."""
+    def __init__(self):
+        super().__init__('surgeon_console_node')
+        self.publisher_ = self.create_publisher(String, '/endo_teleop/command', 10)
+        self.current_mode = 'STANDARD'
+        self.estop = False
+        self.seq = 0
+
+    def publish_command(self, cmd: TeleopCommand):
+        self.seq += 1
+        cmd.seq = self.seq
+        msg = String()
+        msg.data = cmd.to_json()
+        self.publisher_.publish(msg)
+
+    def run_keyboard_loop(self):
+        old_settings = termios.tcgetattr(sys.stdin)
+        try:
+            tty.setcbreak(sys.stdin.fileno())
+            while rclpy.ok():
+                rclpy.spin_once(self, timeout_sec=0.05)
+                ready, _, _ = select.select([sys.stdin], [], [], 0.05)
+                if not ready:
+                    continue
+                key = sys.stdin.read(1)
+                if key == '\x03' or key.lower() == 'x':
+                    break
+                self._handle_key(key)
+        finally:
+            termios.tcsetattr(sys.stdin, termios.TCSADRAIN, old_settings)
+
+    def _handle_key(self, key: str):
+        k = key.lower()
+        if key == ' ':
+            self.estop = not self.estop
+            self.publish_command(TeleopCommand(mode=self.current_mode, estop=self.estop, action='STOP'))
+        elif key in ('1', '2', '3'):
+            self.current_mode = {'1': 'MICRO', '2': 'STANDARD', '3': 'RAPID'}[key]
+            self.publish_command(TeleopCommand(mode=self.current_mode, estop=self.estop, action='STOP'))
+        elif k in ('w', 'a', 's', 'd', 'q', 'e', 'z', 'c'):
+            lin_x, ang_z, _ = key_to_base_velocity(k)
+            self.publish_command(TeleopCommand(
+                linear_x=lin_x, angular_z=ang_z, mode=self.current_mode, estop=self.estop, action='MOVE'
+            ))</pre>
+              </div>
+            </div>
+
+            <!-- Tab 2: Subscriber -->
+            <div class="tab-panel" id="tab-sub">
+              <div class="code-block">
+                <div class="code-header"><span>src/med_endo_teleop/med_endo_teleop/endo_actuator_node.py (Node Subscriber)</span><button class="copy-btn" type="button">Salin</button></div>
+                <pre>import math, os
+from geometry_msgs.msg import Twist
+import rclpy
+from rclpy.node import Node
+from std_msgs.msg import String
+try:
+    from turtlesim_msgs.msg import Pose
+    from turtlesim_msgs.srv import SetPen
+except ImportError:
+    from turtlesim.msg import Pose
+    from turtlesim.srv import SetPen
+from med_endo_teleop.safety_controller import (
+    SAFE_MAX, SAFE_MIN, SURGICAL_MODES, TeleopCommand, evaluate_virtual_fixture
+)
+
+class EndoActuatorNode(Node):
+    """Node Subscriber: Virtual Fixture -> Turtlesim &amp; Layar Monitor Telemetri."""
+    def __init__(self):
+        super().__init__('endo_actuator_node')
+        self.cmd_sub = self.create_subscription(String, '/endo_teleop/command', self._on_teleop_command, 10)
+        self.pose_sub = self.create_subscription(Pose, '/turtle1/pose', self._on_pose_update, 10)
+        self.vel_pub = self.create_publisher(Twist, '/turtle1/cmd_vel', 10)
+        self.pen_client = self.create_client(SetPen, '/turtle1/set_pen')
+        self.pose_x, self.pose_y, self.pose_theta = 5.54, 5.54, 0.0
+        self.display_timer = self.create_timer(0.2, self._render_screen_monitor)
+
+    def _on_pose_update(self, msg: Pose):
+        self.pose_x, self.pose_y, self.pose_theta = msg.x, msg.y, msg.theta
+
+    def _on_teleop_command(self, msg: String):
+        cmd = TeleopCommand.from_json(msg.data)
+        evaluation = evaluate_virtual_fixture(cmd, self.pose_x, self.pose_y, self.pose_theta)
+        twist = Twist()
+        twist.linear.x = float(evaluation.safe_linear_x)
+        twist.angular.z = float(evaluation.safe_angular_z)
+        self.vel_pub.publish(twist)</pre>
+              </div>
+            </div>
+
+            <!-- Tab 3: Safety Controller -->
+            <div class="tab-panel" id="tab-safe">
+              <div class="code-block">
+                <div class="code-header"><span>src/med_endo_teleop/med_endo_teleop/safety_controller.py (Virtual Fixture)</span><button class="copy-btn" type="button">Salin</button></div>
+                <pre>SAFE_MIN = 1.5
+SAFE_MAX = 9.5
+WARN_MARGIN = 0.7
+
+def compute_wall_distance(x: float, y: float) -&gt; float:
+    return min(x - SAFE_MIN, SAFE_MAX - x, y - SAFE_MIN, SAFE_MAX - y)
+
+def evaluate_virtual_fixture(cmd, pose_x, pose_y, pose_theta, dt_lookahead=0.25):
+    dist = compute_wall_distance(pose_x, pose_y)
+    if cmd.estop or cmd.action == 'STOP':
+        return SafetyEvaluation(0.0, 0.0, 'ESTOP_ACTIVE' if cmd.estop else 'SAFE', 'E-Stop / Standby', dist)
+
+    mode_cfg = SURGICAL_MODES[cmd.mode]
+    scaled_lin = cmd.linear_x * mode_cfg['linear_scale']
+    scaled_ang = cmd.angular_z * mode_cfg['angular_scale']
+
+    pred_x = pose_x + scaled_lin * math.cos(pose_theta) * dt_lookahead
+    pred_y = pose_y + scaled_lin * math.sin(pose_theta) * dt_lookahead
+    pred_dist = compute_wall_distance(pred_x, pred_y)
+
+    if pred_dist &lt; 0.0 and pred_dist &lt; dist:
+        return SafetyEvaluation(0.0, scaled_ang, 'BOUNDARY_CLAMPED', 'Virtual Fixture Aktif!', dist)
+    if dist &lt; WARN_MARGIN:
+        return SafetyEvaluation(scaled_lin * 0.5, scaled_ang, 'WARNING', 'Redaman 50% aktif', dist)
+    return SafetyEvaluation(scaled_lin, scaled_ang, 'SAFE', 'Zona operasi aman', dist)</pre>
+              </div>
+            </div>
+
+            <!-- Tab 4: Launch -->
+            <div class="tab-panel" id="tab-launch">
+              <div class="code-block">
+                <div class="code-header"><span>src/med_endo_teleop/launch/endo_teleop.launch.py</span><button class="copy-btn" type="button">Salin</button></div>
+                <pre>from launch import LaunchDescription
+from launch_ros.actions import Node
+
+def generate_launch_description():
+    return LaunchDescription([
+        Node(
+            package='turtlesim',
+            executable='turtlesim_node',
+            name='turtlesim',
+            output='screen',
+            parameters=[{'background_r': 18, 'background_g': 38, 'background_b': 58}],
+        ),
+        Node(
+            package='med_endo_teleop',
+            executable='endo_actuator',
+            name='endo_actuator_node',
+            output='screen',
+        ),
+    ])</pre>
+              </div>
+            </div>
+
+            <!-- Tab 5: Setup.py -->
+            <div class="tab-panel" id="tab-setup">
+              <div class="code-block">
+                <div class="code-header"><span>src/med_endo_teleop/setup.py</span><button class="copy-btn" type="button">Salin</button></div>
+                <pre>import os
+from glob import glob
+from setuptools import find_packages, setup
+
+package_name = 'med_endo_teleop'
+
+setup(
+    name=package_name,
+    version='1.0.0',
+    packages=find_packages(exclude=['test']),
+    data_files=[
+        ('share/ament_index/resource_index/packages', ['resource/' + package_name]),
+        ('share/' + package_name, ['package.xml']),
+        (os.path.join('share', package_name, 'launch'), glob('launch/*.launch.py')),
+    ],
+    install_requires=['setuptools'],
+    zip_safe=True,
+    extras_require={'test': ['pytest']},
+    entry_points={
+        'console_scripts': [
+            'surgeon_console = med_endo_teleop.surgeon_console_node:main',
+            'endo_actuator = med_endo_teleop.endo_actuator_node:main',
+        ],
+    },
+)</pre>
+              </div>
+            </div>
+          </div>
+          <p style="font-size:13px; color:var(--text-muted); margin-top:8px;">
+            💡 Kode lengkap versi produksi (termasuk layanan <code>SetPen</code>, <code>Clear</code>, <code>TeleportAbsolute</code>, dan unit test) tersedia langsung di folder <code>src/med_endo_teleop/</code> pada repositori ini.
+          </p>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="step-card">
+          <div class="step-head">
+            <div class="step-num">4</div>
+            <h3>Build Package &amp; Cara Menjalankan Node</h3>
+          </div>
+          <p><strong>4.1 Build workspace dengan <code>colcon</code>:</strong></p>
+          <div class="code-block">
+            <div class="code-header"><span>Terminal (Root Workspace)</span><button class="copy-btn" type="button">Salin</button></div>
+            <pre>cd ~/med_endo_teleop_ros2
+source /opt/ros/lyrical/setup.bash
+colcon build --packages-select med_endo_teleop --symlink-install
+source install/setup.bash</pre>
+          </div>
+
+          <p><strong>4.2 Jalankan sistem pada 3 terminal terpisah:</strong></p>
+          <div class="code-block">
+            <div class="code-header"><span>Terminal 1 — Simulator Turtlesim + Node Subscriber &amp; Monitor Layar</span><button class="copy-btn" type="button">Salin</button></div>
+            <pre>cd ~/med_endo_teleop_ros2 &amp;&amp; source /opt/ros/lyrical/setup.bash &amp;&amp; source install/setup.bash
+ros2 launch med_endo_teleop endo_teleop.launch.py</pre>
+          </div>
+
+          <div class="code-block">
+            <div class="code-header"><span>Terminal 2 — Node Publisher (Konsol Keyboard Dokter Bedah)</span><button class="copy-btn" type="button">Salin</button></div>
+            <pre>cd ~/med_endo_teleop_ros2 &amp;&amp; source /opt/ros/lyrical/setup.bash &amp;&amp; source install/setup.bash
+ros2 run med_endo_teleop surgeon_console</pre>
+          </div>
+
+          <div class="code-block">
+            <div class="code-header"><span>Terminal 3 — Visualisasi RQT Graph &amp; Inspeksi Topik</span><button class="copy-btn" type="button">Salin</button></div>
+            <pre>source /opt/ros/lyrical/setup.bash
+ros2 run rqt_graph rqt_graph</pre>
+          </div>
+
+          <p><strong>4.3 Daftar Tombol Kendali Keyboard (Terminal 2):</strong></p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Tombol</th><th>Fungsi Teleoperasi Medis</th><th>Efek pada Output Device</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><code>W</code> / <code>S</code></td><td>Insersi Maju / Retraksi Mundur</td><td>Menggerakkan ujung endoskopi maju/mundur pada Turtlesim</td></tr>
+                <tr><td><code>A</code> / <code>D</code></td><td>Rotasi Kiri (CCW) / Kanan (CW)</td><td>Memutar arah sudut pandang endoskopi</td></tr>
+                <tr><td><code>Q</code> / <code>E</code></td><td>Gerak Kurva Maju Kiri / Kanan</td><td>Navigasi melengkung mengikuti kontur saluran organ</td></tr>
+                <tr><td><code>1</code> / <code>2</code> / <code>3</code></td><td>Mode Micro (0.4x) / Standard (1.0x) / Rapid (1.8x)</td><td>Mengubah skala kecepatan &amp; warna jejak (Hijau / Biru / Ungu)</td></tr>
+                <tr><td><code>SPACE</code></td><td>Toggle <strong>Emergency Stop (E-Stop)</strong></td><td>Mengunci seluruh gerak &amp; menampilkan status bahaya di layar</td></tr>
+                <tr><td><code>K</code> / <code>R</code></td><td>Clear Trail / Reset Pose ke Pusat</td><td>Membersihkan lintasan atau mengembalikan ke koordinat (5.54, 5.54)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: TREE FOLDER PACKAGE -->
+      <section class="doc-section" id="tree">
+        <div class="section-header">
+          <span class="section-tag">BAGIAN 05</span>
+          <h2>Screenshot Struktur <code>tree</code> Folder Package</h2>
+        </div>
+
+        <p>
+          Struktur direktori package ROS 2 <code>med_endo_teleop</code> disusun mengikuti standar resmi <code>ament_python</code> agar dapat di-<em>build</em> secara deterministik menggunakan <code>colcon build</code>.
+        </p>
+
+        <div class="figure-card">
+          <img src="assets/tree_package.svg" alt="Tampilan tree folder package med_endo_teleop" class="zoomable">
+          <div class="figure-caption">
+            Gambar 2. Tampilan output perintah <code>tree src/med_endo_teleop</code> yang memperlihatkan struktur lengkap package (klik untuk memperbesar).
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>File / Direktori</th><th>Deskripsi &amp; Fungsi</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>launch/endo_teleop.launch.py</code></td><td>Launch file ROS 2 untuk menjalankan <code>turtlesim_node</code> (latar biru-slate) dan <code>endo_actuator_node</code> secara bersamaan.</td></tr>
+              <tr><td><code>med_endo_teleop/surgeon_console_node.py</code></td><td><strong>Node Publisher</strong> (<code>/surgeon_console_node</code>) pembaca input keyboard non-blocking yang mempublikasikan JSON ke <code>/endo_teleop/command</code>.</td></tr>
+              <tr><td><code>med_endo_teleop/endo_actuator_node.py</code></td><td><strong>Node Subscriber</strong> (<code>/endo_actuator_node</code>) yang menerima perintah, menerapkan Virtual Fixture, menggerakkan <code>turtlesim</code>, dan me-render Layar Monitor Telemetri 5 Hz.</td></tr>
+              <tr><td><code>med_endo_teleop/safety_controller.py</code></td><td>Modul inti algoritma <em>Virtual Fixture (Active Constraints)</em>, profil skala kecepatan bedah, dan serialisasi protokol JSON.</td></tr>
+              <tr><td><code>package.xml</code> &amp; <code>setup.py</code></td><td>Manifest dependensi ROS 2 dan registrasi <em>console script entry points</em> (<code>surgeon_console</code> &amp; <code>endo_actuator</code>).</td></tr>
+              <tr><td><code>test/test_safety_logic.py</code></td><td>Unit test otomatis untuk memvalidasi encoding JSON, skala mode bedah, E-Stop, redaman zona peringatan, dan pemblokiran dinding organ.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 6: RQT GRAPH -->
+      <section class="doc-section" id="rqt">
+        <div class="section-header">
+          <span class="section-tag">BAGIAN 06</span>
+          <h2>Tampilan RQT Graph (Node &amp; Topik Aktif)</h2>
+        </div>
+
+        <p>
+          Saat kedua node utama (<code>/surgeon_console_node</code> dan <code>/endo_actuator_node</code>) beserta output simulator (<code>/turtlesim</code>) dijalankan secara bersamaan, perintah <code>ros2 run rqt_graph rqt_graph</code> (mode <strong>Nodes/Topics (all)</strong>) memperlihatkan grafik komunikasi <em>closed-loop</em> berikut:
+        </p>
+
+        <div class="figure-card">
+          <img src="assets/rqt_graph.svg" alt="RQT Graph menunjukkan node surgeon_console_node, endo_actuator_node, turtlesim serta topik /endo_teleop/command, /turtle1/cmd_vel, dan /turtle1/pose" class="zoomable">
+          <div class="figure-caption">
+            Gambar 3. RQT Graph package <code>med_endo_teleop</code> yang menampilkan 3 Node aktif (elips) dan 3 Topik aktif (kotak) beserta jalur umpan balik posisi Virtual Fixture (klik untuk zoom).
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Nama Node</th><th>Peran</th><th>Publish ke Topik</th><th>Subscribe dari Topik</th><th>Tipe Pesan</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>/surgeon_console_node</code></td>
+                <td><span class="badge badge-teal">Publisher</span></td>
+                <td><code>/endo_teleop/command</code></td>
+                <td>— (Input Keyboard)</td>
+                <td><code>std_msgs/msg/String</code></td>
+              </tr>
+              <tr>
+                <td><code>/endo_actuator_node</code></td>
+                <td><span class="badge badge-blue">Subscriber + Safety</span></td>
+                <td><code>/turtle1/cmd_vel</code></td>
+                <td><code>/endo_teleop/command</code><br><code>/turtle1/pose</code></td>
+                <td><code>geometry_msgs/msg/Twist</code></td>
+              </tr>
+              <tr>
+                <td><code>/turtlesim</code></td>
+                <td><span class="badge badge-warn">Output Simulator</span></td>
+                <td><code>/turtle1/pose</code></td>
+                <td><code>/turtle1/cmd_vel</code></td>
+                <td><code>turtlesim_msgs/msg/Pose</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-blue">
+          <strong>Tips Verifikasi Screenshot Asli dari Ubuntu/WSL2 Anda:</strong>
+          Setelah menginstal ROS 2 dan menjalankan ketiga terminal pada Langkah 4, buka <code>rqt_graph</code>, pilih dropdown <strong>Nodes/Topics (all)</strong>, lalu tekan tombol refresh (ikon panah melingkar). Anda juga dapat menimpa file <code>docs/assets/rqt_graph.svg</code> atau mengganti tag <code>&lt;img&gt;</code> dengan tangkapan layar PNG asli dari komputer Anda.
+        </div>
+      </section>
+
+      <!-- SECTION 7: CATATAN KENDALA & TROUBLESHOOTING -->
+      <section class="doc-section" id="troubleshooting">
+        <div class="section-header">
+          <span class="section-tag">BAGIAN 07</span>
+          <h2>Catatan Kendala &amp; Langkah Troubleshooting</h2>
+        </div>
+
+        <p>
+          Selama perancangan dan pengujian sistem teleoperasi ROS 2, berikut adalah daftar kendala teknis utama yang ditemukan beserta analisis akar masalah dan langkah penyelesaiannya. Gunakan filter kategori untuk mencari kendala tertentu dengan cepat:
+        </p>
+
+        <div class="filter-row">
+          <button class="filter-pill active" data-filter="all" type="button">Semua (8)</button>
+          <button class="filter-pill" data-filter="env" type="button">Instalasi &amp; Environment</button>
+          <button class="filter-pill" data-filter="gui" type="button">GUI / WSL2</button>
+          <button class="filter-pill" data-filter="node" type="button">Node &amp; Keyboard</button>
+          <button class="filter-pill" data-filter="rqt" type="button">RQT Graph &amp; Safety</button>
+        </div>
+
+        <div class="trouble-card" data-category="env">
+          <div class="trouble-head">
+            <span class="trouble-title">1. Error <code>ros2: command not found</code> atau <code>Package 'med_endo_teleop' not found</code></span>
+            <span class="badge badge-teal">Environment</span>
+          </div>
+          <div class="trouble-grid">
+            <div class="trouble-box"><strong>Gejala / Error</strong>Terminal baru tidak mengenali perintah <code>ros2</code> atau gagal menemukan executable <code>surgeon_console</code> setelah build.</div>
+            <div class="trouble-box"><strong>Penyebab</strong>Script environment ROS 2 (underlay) dan hasil build workspace (overlay) belum di-<em>source</em> pada sesi shell tersebut.</div>
+            <div class="trouble-box"><strong>Solusi</strong>Jalankan <code>source /opt/ros/lyrical/setup.bash</code> dan <code>source ~/med_endo_teleop_ros2/install/setup.bash</code> di setiap terminal baru, atau tambahkan ke <code>~/.bashrc</code>.</div>
+          </div>
+        </div>
+
+        <div class="trouble-card" data-category="env">
+          <div class="trouble-head">
+            <span class="trouble-title">2. Gagal <code>colcon build</code> atau Launch File Tidak Ditemukan</span>
+            <span class="badge badge-teal">Build &amp; Setup</span>
+          </div>
+          <div class="trouble-grid">
+            <div class="trouble-box"><strong>Gejala / Error</strong>Perintah <code>ros2 launch med_endo_teleop endo_teleop.launch.py</code> memunculkan pesan <code>file 'endo_teleop.launch.py' was not found in the share directory</code>.</div>
+            <div class="trouble-box"><strong>Penyebab</strong>Folder <code>launch/*.launch.py</code> belum didaftarkan pada list <code>data_files</code> di dalam <code>setup.py</code>.</div>
+            <div class="trouble-box"><strong>Solusi</strong>Tambahkan baris <code>(os.path.join('share', package_name, 'launch'), glob('launch/*.launch.py'))</code> di <code>setup.py</code>, lalu jalankan ulang <code>colcon build --packages-select med_endo_teleop</code>.</div>
+          </div>
+        </div>
+
+        <div class="trouble-card" data-category="gui">
+          <div class="trouble-head">
+            <span class="trouble-title">3. Jendela <code>turtlesim</code> atau <code>rqt_graph</code> Tidak Muncul di WSL2 (Error Qt / XCB)</span>
+            <span class="badge badge-blue">GUI / WSL2</span>
+          </div>
+          <div class="trouble-grid">
+            <div class="trouble-box"><strong>Gejala / Error</strong>Muncul pesan <code>qt.qpa.xcb: could not connect to display</code> saat menjalankan aplikasi GUI ROS 2 pada Windows WSL2.</div>
+            <div class="trouble-box"><strong>Penyebab</strong>WSLg belum aktif/usang atau variabel lingkungan <code>DISPLAY</code> tidak mengarah ke server GUI WSLg.</div>
+            <div class="trouble-box"><strong>Solusi</strong>Jalankan <code>wsl --update</code> di PowerShell Windows, restart WSL (<code>wsl --shutdown</code>), lalu pastikan di Ubuntu <code>echo $DISPLAY</code> bernilai <code>:0</code>. Pada Windows 10 tanpa WSLg, gunakan VcXsrv dengan <em>Disable access control</em>.</div>
+          </div>
+        </div>
+
+        <div class="trouble-card" data-category="node">
+          <div class="trouble-head">
+            <span class="trouble-title">4. Error <code>termios.error: (25, 'Inappropriate ioctl for device')</code> pada Node Keyboard</span>
+            <span class="badge badge-warn">Node &amp; Keyboard</span>
+          </div>
+          <div class="trouble-grid">
+            <div class="trouble-box"><strong>Gejala / Error</strong><code>surgeon_console_node</code> langsung berhenti dengan error <code>termios</code> ketika dimasukkan ke dalam <code>endo_teleop.launch.py</code>.</div>
+            <div class="trouble-box"><strong>Penyebab</strong>Proses yang diluncurkan via <code>ros2 launch</code> tidak memiliki <em>interactive TTY</em> (stdin tidak terhubung langsung ke keyboard terminal).</div>
+            <div class="trouble-box"><strong>Solusi</strong>Pisahkan <code>surgeon_console_node</code> dari launch file dan jalankan langsung pada terminal interaktif terpisah dengan <code>ros2 run med_endo_teleop surgeon_console</code>. Kami juga menambahkan pengecekan <code>sys.stdin.isatty()</code> agar pesan error informatif.</div>
+          </div>
+        </div>
+
+        <div class="trouble-card" data-category="node">
+          <div class="trouble-head">
+            <span class="trouble-title">5. Terminal Berantakan (Tidak Muncul Ketikan) Setelah Keluar Paksa dari Konsol</span>
+            <span class="badge badge-warn">Node &amp; Keyboard</span>
+          </div>
+          <div class="trouble-grid">
+            <div class="trouble-box"><strong>Gejala / Error</strong>Setelah node Publisher dihentikan mendadak, karakter yang diketik di terminal Linux tidak terlihat (mode <em>cbreak/raw</em> tertinggal).</div>
+            <div class="trouble-box"><strong>Penyebab</strong>Pengaturan atribut <code>termios</code> terminal belum dikembalikan sebelum proses berakhir.</div>
+            <div class="trouble-box"><strong>Solusi</strong>Bungkus loop pembacaan keyboard dengan blok <code>try ... finally: termios.tcsetattr(...)</code> di kode Python. Jika terlanjur terjadi di terminal, ketik perintah <code>reset</code> atau <code>stty sane</code> lalu tekan Enter.</div>
+          </div>
+        </div>
+
+        <div class="trouble-card" data-category="rqt">
+          <div class="trouble-head">
+            <span class="trouble-title">6. Node atau Topik Tidak Tampil di <code>rqt_graph</code></span>
+            <span class="badge badge-danger">RQT Graph</span>
+          </div>
+          <div class="trouble-grid">
+            <div class="trouble-box"><strong>Gejala / Error</strong>Jendela <code>rqt_graph</code> tampak kosong atau hanya menampilkan <code>/turtlesim</code> tanpa topik <code>/endo_teleop/command</code>.</div>
+            <div class="trouble-box"><strong>Penyebab</strong>Mode tampilan masih di <em>Nodes only</em>, filter <em>Hide Dead Sinks/Leaf topics</em> menyembunyikan topik yang belum punya pasangan, atau <code>ROS_DOMAIN_ID</code> antar terminal berbeda.</div>
+            <div class="trouble-box"><strong>Solusi</strong>Pastikan kedua node aktif bersamaan, ubah dropdown kiri atas ke <strong>Nodes/Topics (all)</strong>, klik tombol Refresh, dan pastikan semua terminal memakai <code>ROS_DOMAIN_ID</code> yang sama (default <code>0</code>).</div>
+          </div>
+        </div>
+
+        <div class="trouble-card" data-category="rqt">
+          <div class="trouble-head">
+            <span class="trouble-title">7. Endoskopi Terkunci (<em>Stuck</em>) di Batas Virtual Fixture</span>
+            <span class="badge badge-danger">Logika Safety</span>
+          </div>
+          <div class="trouble-grid">
+            <div class="trouble-box"><strong>Gejala / Error</strong>Pada iterasi awal, saat ujung endoskopi menyentuh batas <code>X = 9.5</code>, endoskopi tidak bisa mundur maupun berputar kembali ke tengah rongga.</div>
+            <div class="trouble-box"><strong>Penyebab</strong>Kondisi batas awal memblokir seluruh kecepatan linier dan angular setiap kali <code>pose_x &gt;= 9.5</code> tanpa melihat arah gerak perintah.</div>
+            <div class="trouble-box"><strong>Solusi</strong>Perbaiki algoritma <code>evaluate_virtual_fixture()</code> dengan prediksi posisi <em>lookahead</em> (<code>dt = 0.25 s</code>): hanya blokir gerak linier jika <code>pred_dist &lt; 0</code> DAN <code>pred_dist &lt; dist</code> (arah semakin keluar batas), sembari tetap mengizinkan rotasi &amp; gerak mundur.</div>
+          </div>
+        </div>
+
+        <div class="trouble-card" data-category="node">
+          <div class="trouble-head">
+            <span class="trouble-title">8. <code>/endo_actuator_node</code> Tidak Muncul di <code>rqt_graph</code> pada ROS 2 Lyrical (<code>No module named 'turtlesim.msg'</code>)</span>
+            <span class="badge badge-warn">Node &amp; ROS 2 Lyrical</span>
+          </div>
+          <div class="trouble-grid">
+            <div class="trouble-box"><strong>Gejala / Error</strong>Pada <code>rqt_graph</code> hanya muncul 2 bagan terpisah (<code>/turtlesim</code> dan <code>/surgeon_console_node</code>) tanpa <code>/endo_actuator_node</code> dan tanpa panah penghubung topik.</div>
+            <div class="trouble-box"><strong>Penyebab</strong>Di ROS 2 Kilted/Lyrical, definisi pesan dan service <code>turtlesim</code> dipindahkan ke paket terpisah bernama <code>turtlesim_msgs</code>, sehingga <code>from turtlesim.msg import Pose</code> gagal di-import.</div>
+            <div class="trouble-box"><strong>Solusi</strong>Gunakan blok <code>try: from turtlesim_msgs.msg import Pose ... except ImportError: from turtlesim.msg import Pose</code> pada <code>endo_actuator_node.py</code>, lalu build ulang dengan <code>colcon build</code>.</div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div><strong>EndoTeleop-ROS2</strong> — UAS BM25-41203 Robotika Medis, Teknik Biomedis ITERA.</div>
+        <div>Dibangun dengan ROS 2 (<code>rclpy</code>) • MIT License</div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Perbesar gambar">
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: med-endo-teleop
+Version: 1.0.0
+Summary: ROS 2 Surgical/Endoscopy Teleoperation System with Virtual Fixture Safety
+Maintainer: Kelompok Robotika Medis ITERA
+Maintainer-email: kelompok.robotika@student.itera.ac.id
+License: MIT
+Provides-Extra: test

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500" role="img" aria-label="RQT Graph med_endo_teleop showing nodes and topics">
+  <defs>
+    <style>
+      .win-bg { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .titlebar { fill: #1e293b; }
+      .toolbar { fill: #eef2f6; stroke: #cbd5e1; stroke-width: 1; }
+      .title-text { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; font-weight: 600; fill: #f1f5f9; }
+      .ui-text { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; fill: #334155; }
+      .ui-muted { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 11px; fill: #64748b; }
+      .node-ellipse { fill: #ffffff; stroke: #0f766e; stroke-width: 2.2; }
+      .node-ellipse-sim { fill: #ffffff; stroke: #1d4ed8; stroke-width: 2.2; }
+      .topic-rect { fill: #f0fdfa; stroke: #0d9488; stroke-width: 1.8; }
+      .topic-rect-sim { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.8; }
+      .node-label { font-family: 'Consolas', 'Courier New', monospace; font-size: 14px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .topic-label { font-family: 'Consolas', 'Courier New', monospace; font-size: 13px; font-weight: 600; fill: #0f172a; text-anchor: middle; }
+      .msg-type { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 11px; fill: #475569; text-anchor: middle; }
+      .edge { fill: none; stroke: #334155; stroke-width: 2; }
+      .edge-fb { fill: none; stroke: #2563eb; stroke-width: 2; stroke-dasharray: 6 4; }
+      .badge-bg { fill: #0f172a; }
+      .badge-text { font-family: 'Consolas', monospace; font-size: 11px; fill: #38bdf8; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect x="10" y="10" width="1080" height="480" rx="10" class="win-bg"/>
+  <!-- Titlebar -->
+  <path d="M 10 20 Q 10 10 20 10 L 1080 10 Q 1090 10 1090 20 L 1090 46 L 10 46 Z" class="titlebar"/>
+  <circle cx="32" cy="28" r="6" fill="#ef4444"/>
+  <circle cx="52" cy="28" r="6" fill="#f59e0b"/>
+  <circle cx="72" cy="28" r="6" fill="#22c55e"/>
+  <text x="550" y="33" class="title-text" text-anchor="middle">Node Graph — rqt_graph (ROS 2 Lyrical / med_endo_teleop)</text>
+
+  <!-- rqt_graph Toolbar -->
+  <rect x="11" y="46" width="1078" height="42" class="toolbar"/>
+  <rect x="28" y="55" width="165" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="38" y="71" class="ui-text">Nodes/Topics (all)</text>
+  <text x="176" y="71" class="ui-muted">▾</text>
+
+  <rect x="210" y="55" width="150" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="220" y="71" class="ui-muted">Filter: /endo_teleop...</text>
+
+  <text x="385" y="71" class="ui-text">Group: [2]</text>
+  <rect x="468" y="61" width="12" height="12" rx="2" fill="#0d9488"/>
+  <path d="M 470 67 L 473 70 L 478 63" stroke="#fff" stroke-width="1.8" fill="none"/>
+  <text x="486" y="71" class="ui-text">Hide: Dead sinks</text>
+
+  <rect x="605" y="61" width="12" height="12" rx="2" fill="#0d9488"/>
+  <path d="M 607 67 L 610 70 L 615 63" stroke="#fff" stroke-width="1.8" fill="none"/>
+  <text x="623" y="71" class="ui-text">Leaf topics</text>
+
+  <rect x="708" y="61" width="12" height="12" rx="2" fill="#0d9488"/>
+  <path d="M 710 67 L 713 70 L 718 63" stroke="#fff" stroke-width="1.8" fill="none"/>
+  <text x="726" y="71" class="ui-text">Debug</text>
+
+  <rect x="880" y="55" width="190" height="24" rx="12" class="badge-bg"/>
+  <text x="975" y="71" class="badge-text" text-anchor="middle">Active: 3 Nodes | 3 Topics</text>
+
+  <!-- Canvas Subtle Grid -->
+  <rect x="24" y="102" width="1052" height="328" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+
+  <!-- Namespace Container: /endo_teleop -->
+  <rect x="268" y="156" width="210" height="100" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="5 4"/>
+  <text x="280" y="175" class="ui-muted" font-weight="600">/endo_teleop</text>
+
+  <!-- Namespace Container: /turtle1 -->
+  <rect x="720" y="148" width="178" height="242" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="5 4"/>
+  <text x="732" y="167" class="ui-muted" font-weight="600">/turtle1</text>
+
+  <!-- EDGES -->
+  <!-- surgeon_console_node -> /endo_teleop/command -->
+  <path d="M 238 212 L 284 212" class="edge" marker-end="url(#arrow)"/>
+  <!-- /endo_teleop/command -> endo_actuator_node -->
+  <path d="M 462 212 L 502 212" class="edge" marker-end="url(#arrow)"/>
+  <!-- endo_actuator_node -> /turtle1/cmd_vel -->
+  <path d="M 692 212 L 732 212" class="edge" marker-end="url(#arrow)"/>
+  <!-- /turtle1/cmd_vel -> turtlesim -->
+  <path d="M 884 212 L 916 212" class="edge" marker-end="url(#arrow)"/>
+
+  <!-- Feedback Loop: turtlesim -> /turtle1/pose -> endo_actuator_node -->
+  <path d="M 988 250 L 988 338 L 886 338" class="edge-fb" marker-end="url(#arrow-blue)"/>
+  <path d="M 734 338 L 600 338 L 600 256" class="edge-fb" marker-end="url(#arrow-blue)"/>
+
+  <!-- NODE 1: /surgeon_console_node -->
+  <g filter="url(#shadow)">
+    <ellipse cx="140" cy="212" rx="98" ry="42" class="node-ellipse"/>
+    <text x="140" y="207" class="node-label">/surgeon_console_node</text>
+    <text x="140" y="226" class="msg-type">Publisher (Keyboard Input)</text>
+  </g>
+
+  <!-- TOPIC 1: /endo_teleop/command -->
+  <g filter="url(#shadow)">
+    <rect x="286" y="186" width="176" height="52" rx="6" class="topic-rect"/>
+    <text x="374" y="208" class="topic-label">/endo_teleop/command</text>
+    <text x="374" y="226" class="msg-type">std_msgs/msg/String (JSON)</text>
+  </g>
+
+  <!-- NODE 2: /endo_actuator_node -->
+  <g filter="url(#shadow)">
+    <ellipse cx="598" cy="212" rx="94" ry="42" class="node-ellipse"/>
+    <text x="598" y="207" class="node-label">/endo_actuator_node</text>
+    <text x="598" y="226" class="msg-type">Subscriber + Virtual Fixture</text>
+  </g>
+
+  <!-- TOPIC 2: /turtle1/cmd_vel -->
+  <g filter="url(#shadow)">
+    <rect x="734" y="186" width="150" height="52" rx="6" class="topic-rect-sim"/>
+    <text x="809" y="208" class="topic-label">/turtle1/cmd_vel</text>
+    <text x="809" y="226" class="msg-type">geometry_msgs/Twist</text>
+  </g>
+
+  <!-- NODE 3: /turtlesim -->
+  <g filter="url(#shadow)">
+    <ellipse cx="988" cy="212" rx="70" ry="38" class="node-ellipse-sim"/>
+    <text x="988" y="208" class="node-label">/turtlesim</text>
+    <text x="988" y="226" class="msg-type">Output Simulator</text>
+  </g>
+
+  <!-- TOPIC 3: /turtle1/pose (Feedback) -->
+  <g filter="url(#shadow)">
+    <rect x="734" y="312" width="150" height="52" rx="6" class="topic-rect-sim"/>
+    <text x="809" y="334" class="topic-label">/turtle1/pose</text>
+    <text x="809" y="352" class="msg-type">turtlesim/msg/Pose</text>
+  </g>
+
+  <!-- Feedback annotation -->
+  <text x="668" y="360" class="msg-type" fill="#2563eb" font-weight="600">Closed-Loop Pose Feedback (Virtual Fixture)</text>
+
+  <!-- Footer Legend -->
+  <rect x="24" y="440" width="1052" height="38" rx="6" fill="#f1f5f9"/>
+  <ellipse cx="52" cy="459" rx="14" ry="9" class="node-ellipse"/>
+  <text x="74" y="463" class="ui-text">Node ROS 2 (Oval)</text>
+
+  <rect x="220" y="450" width="24" height="18" rx="3" class="topic-rect"/>
+  <text x="252" y="463" class="ui-text">Topik ROS 2 (Persegi)</text>
+
+  <line x1="420" y1="459" x2="455" y2="459" class="edge" marker-end="url(#arrow)"/>
+  <text x="466" y="463" class="ui-text">Aliran Perintah (Command Flow)</text>
+
+  <line x1="700" y1="459" x2="735" y2="459" class="edge-fb" marker-end="url(#arrow-blue)"/>
+  <text x="746" y="463" class="ui-text">Umpan Balik Posisi (Safety Feedback)</text>
+</svg>

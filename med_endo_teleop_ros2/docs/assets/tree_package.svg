@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="880" height="480" role="img" aria-label="Terminal screenshot of tree folder package med_endo_teleop">
+  <defs>
+    <style>
+      .term-bg { fill: #0f172a; stroke: #334155; stroke-width: 1.5; }
+      .term-bar { fill: #1e293b; }
+      .bar-title { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; fill: #cbd5e1; font-weight: 600; }
+      .mono { font-family: 'Consolas', 'JetBrains Mono', 'Courier New', monospace; font-size: 14px; }
+      .prompt-user { fill: #22c55e; font-weight: 700; }
+      .prompt-path { fill: #38bdf8; font-weight: 700; }
+      .cmd { fill: #f8fafc; }
+      .dir { fill: #38bdf8; font-weight: 700; }
+      .py { fill: #34d399; }
+      .xml { fill: #fbbf24; }
+      .cfg { fill: #cbd5e1; }
+      .tree-line { fill: #64748b; }
+      .comment { fill: #94a3b8; font-style: italic; font-size: 12.5px; }
+      .summary { fill: #e2e8f0; }
+    </style>
+  </defs>
+
+  <!-- Terminal Window -->
+  <rect x="8" y="8" width="864" height="464" rx="12" class="term-bg"/>
+  <path d="M 8 20 Q 8 8 20 8 L 860 8 Q 872 8 872 20 L 872 44 L 8 44 Z" class="term-bar"/>
+  <circle cx="30" cy="26" r="6" fill="#ef4444"/>
+  <circle cx="50" cy="26" r="6" fill="#f59e0b"/>
+  <circle cx="70" cy="26" r="6" fill="#22c55e"/>
+  <text x="440" y="31" class="bar-title" text-anchor="middle">ubuntu@itera-ros2:~/med_endo_teleop_ros2 — bash (tree)</text>
+
+  <!-- Command Prompt -->
+  <text x="28" y="76" class="mono">
+    <tspan class="prompt-user">ubuntu@itera-ros2</tspan><tspan class="cmd">:</tspan><tspan class="prompt-path">~/med_endo_teleop_ros2</tspan><tspan class="cmd">$ tree src/med_endo_teleop</tspan>
+  </text>
+
+  <!-- Tree Output -->
+  <text x="28" y="106" class="mono dir">src/med_endo_teleop/</text>
+
+  <text x="28" y="130" class="mono"><tspan class="tree-line">├── </tspan><tspan class="dir">launch/</tspan></text>
+  <text x="28" y="154" class="mono"><tspan class="tree-line">│   └── </tspan><tspan class="py">endo_teleop.launch.py</tspan><tspan class="comment">       # Launch Turtlesim + Subscriber</tspan></text>
+
+  <text x="28" y="178" class="mono"><tspan class="tree-line">├── </tspan><tspan class="dir">med_endo_teleop/</tspan></text>
+  <text x="28" y="202" class="mono"><tspan class="tree-line">│   ├── </tspan><tspan class="py">__init__.py</tspan></text>
+  <text x="28" y="226" class="mono"><tspan class="tree-line">│   ├── </tspan><tspan class="py">endo_actuator_node.py</tspan><tspan class="comment">       # Node Subscriber &amp; Telemetry</tspan></text>
+  <text x="28" y="250" class="mono"><tspan class="tree-line">│   ├── </tspan><tspan class="py">safety_controller.py</tspan><tspan class="comment">        # Logika Virtual Fixture</tspan></text>
+  <text x="28" y="274" class="mono"><tspan class="tree-line">│   └── </tspan><tspan class="py">surgeon_console_node.py</tspan><tspan class="comment">     # Node Publisher (Keyboard)</tspan></text>
+
+  <text x="28" y="298" class="mono"><tspan class="tree-line">├── </tspan><tspan class="xml">package.xml</tspan><tspan class="comment">                     # Manifest &amp; dependensi ROS 2</tspan></text>
+
+  <text x="28" y="322" class="mono"><tspan class="tree-line">├── </tspan><tspan class="dir">resource/</tspan></text>
+  <text x="28" y="346" class="mono"><tspan class="tree-line">│   └── </tspan><tspan class="cfg">med_endo_teleop</tspan><tspan class="comment">             # Marker ament index</tspan></text>
+
+  <text x="28" y="370" class="mono"><tspan class="tree-line">├── </tspan><tspan class="cfg">setup.cfg</tspan></text>
+  <text x="28" y="394" class="mono"><tspan class="tree-line">├── </tspan><tspan class="py">setup.py</tspan><tspan class="comment">                        # Console scripts entry points</tspan></text>
+
+  <text x="28" y="418" class="mono"><tspan class="tree-line">└── </tspan><tspan class="dir">test/</tspan></text>
+  <text x="28" y="442" class="mono"><tspan class="tree-line">    └── </tspan><tspan class="py">test_safety_logic.py</tspan><tspan class="comment">        # Unit test Virtual Fixture</tspan></text>
+
+  <text x="640" y="456" class="mono summary" font-size="12.5">4 directories, 10 files</text>
+</svg>

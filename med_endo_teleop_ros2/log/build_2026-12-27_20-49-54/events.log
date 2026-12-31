@@ -1,0 +1,175 @@
+[0.000000] (-) TimerEvent: {}
+[0.000000] (med_endo_teleop) JobQueued: {'identifier': 'med_endo_teleop', 'dependencies': OrderedDict()}
+[0.000000] (med_endo_teleop) JobStarted: {'identifier': 'med_endo_teleop'}
+[0.110000] (-) TimerEvent: {}
+[0.219000] (-) TimerEvent: {}
+[0.328000] (-) TimerEvent: {}
+[0.438000] (-) TimerEvent: {}
+[0.547000] (-) TimerEvent: {}
+[0.657000] (-) TimerEvent: {}
+[0.766000] (-) TimerEvent: {}
+[0.875000] (-) TimerEvent: {}
+[0.985000] (-) TimerEvent: {}
+[1.094000] (-) TimerEvent: {}
+[1.203000] (-) TimerEvent: {}
+[1.313000] (-) TimerEvent: {}
+[1.422000] (-) TimerEvent: {}
+[1.532000] (-) TimerEvent: {}
+[1.641000] (-) TimerEvent: {}
+[1.750000] (-) TimerEvent: {}
+[1.860000] (-) TimerEvent: {}
+[1.985000] (-) TimerEvent: {}
+[2.094000] (-) TimerEvent: {}
+[2.203000] (-) TimerEvent: {}
+[2.328000] (-) TimerEvent: {}
+[2.438000] (-) TimerEvent: {}
+[2.547000] (-) TimerEvent: {}
+[2.657000] (-) TimerEvent: {}
+[2.766000] (-) TimerEvent: {}
+[2.875000] (-) TimerEvent: {}
+[2.985000] (-) TimerEvent: {}
+[3.094000] (-) TimerEvent: {}
+[3.203000] (-) TimerEvent: {}
+[3.313000] (-) TimerEvent: {}
+[3.422000] (-) TimerEvent: {}
+[3.532000] (-) TimerEvent: {}
+[3.641000] (-) TimerEvent: {}
+[3.750000] (-) TimerEvent: {}
+[3.860000] (-) TimerEvent: {}
+[3.969000] (-) TimerEvent: {}
+[4.078000] (-) TimerEvent: {}
+[4.188000] (-) TimerEvent: {}
+[4.297000] (-) TimerEvent: {}
+[4.407000] (-) TimerEvent: {}
+[4.516000] (-) TimerEvent: {}
+[4.625000] (-) TimerEvent: {}
+[4.750000] (-) TimerEvent: {}
+[4.860000] (-) TimerEvent: {}
+[4.969000] (-) TimerEvent: {}
+[5.078000] (-) TimerEvent: {}
+[5.188000] (-) TimerEvent: {}
+[5.297000] (-) TimerEvent: {}
+[5.407000] (-) TimerEvent: {}
+[5.516000] (-) TimerEvent: {}
+[5.625000] (-) TimerEvent: {}
+[5.735000] (-) TimerEvent: {}
+[5.844000] (-) TimerEvent: {}
+[5.953000] (-) TimerEvent: {}
+[6.063000] (-) TimerEvent: {}
+[6.172000] (-) TimerEvent: {}
+[6.282000] (-) TimerEvent: {}
+[6.391000] (-) TimerEvent: {}
+[6.500000] (-) TimerEvent: {}
+[6.610000] (-) TimerEvent: {}
+[6.719000] (-) TimerEvent: {}
+[6.828000] (-) TimerEvent: {}
+[6.938000] (-) TimerEvent: {}
+[7.047000] (-) TimerEvent: {}
+[7.157000] (-) TimerEvent: {}
+[7.266000] (-) TimerEvent: {}
+[7.375000] (-) TimerEvent: {}
+[7.485000] (-) TimerEvent: {}
+[7.594000] (-) TimerEvent: {}
+[7.703000] (-) TimerEvent: {}
+[7.828000] (-) TimerEvent: {}
+[7.938000] (-) TimerEvent: {}
+[8.047000] (-) TimerEvent: {}
+[8.157000] (-) TimerEvent: {}
+[8.266000] (-) TimerEvent: {}
+[8.375000] (-) TimerEvent: {}
+[8.485000] (-) TimerEvent: {}
+[8.594000] (-) TimerEvent: {}
+[8.703000] (-) TimerEvent: {}
+[8.813000] (-) TimerEvent: {}
+[8.922000] (-) TimerEvent: {}
+[9.032000] (-) TimerEvent: {}
+[9.141000] (-) TimerEvent: {}
+[9.250000] (-) TimerEvent: {}
+[9.360000] (-) TimerEvent: {}
+[9.469000] (-) TimerEvent: {}
+[9.578000] (-) TimerEvent: {}
+[9.688000] (-) TimerEvent: {}
+[9.797000] (-) TimerEvent: {}
+[9.907000] (-) TimerEvent: {}
+[9.922000] (med_endo_teleop) Command: {'cmd': ['C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default\\python.exe', '-W', 'ignore:setup.py install is deprecated', 'setup.py', 'egg_info', '--egg-base', '..\\..\\build\\med_endo_teleop', 'build', '--build-base', 'C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build', 'install', '--record', 'C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\install.log', '--single-version-externally-managed', 'install_data'], 'cwd': 'C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\src\\med_endo_teleop', 'env': {'ALLUSERSPROFILE': 'C:\\ProgramData', 'AMENT_PREFIX_PATH': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows', 'ANSYS252_DIR': 'C:\\Program Files\\ANSYS Inc\\ANSYS Student\\v252\\ANSYS', 'APPDATA': 'C:\\Users\\Lenovo\\AppData\\Roaming', 'AWP_LOCALE252': 'en-us', 'AWP_LOCALE261': 'en-us', 'AWP_ROOT252': 'C:\\Program Files\\ANSYS Inc\\ANSYS Student\\v252', 'CADOE_LIBDIR252': 'C:\\Program Files\\ANSYS Inc\\ANSYS Student\\v252\\CommonFiles\\Language\\en-us', 'CMAKE_PREFIX_PATH': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/gz_math_vendor;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/gz_utils_vendor;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/gz_cmake_vendor;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows', 'COLCON': '1', 'COLCON_PREFIX_PATH': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\', 'CommonProgramFiles': 'C:\\Program Files\\Common Files', 'CommonProgramFiles(x86)': 'C:\\Program Files (x86)\\Common Files', 'CommonProgramW6432': 'C:\\Program Files\\Common Files', 'COMPUTERNAME': 'LAPTOP-0KK1AFKS', 'ComSpec': 'C:\\WINDOWS\\system32\\cmd.exe', 'CONDA_DEFAULT_ENV': 'pixi_ros2_lyrical', 'CONDA_PREFIX': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default', 'CONDA_SHLVL': '1', 'DriverData': 'C:\\Windows\\System32\\Drivers\\DriverData', 'HOMEDRIVE': 'C:', 'HOMEPATH': '\\Users\\Lenovo', 'LOCALAPPDATA': 'C:\\Users\\Lenovo\\AppData\\Local', 'LOGONSERVER': '\\\\LAPTOP-0KK1AFKS', 'NUMBER_OF_PROCESSORS': '12', 'OneDrive': 'C:\\Users\\Lenovo\\OneDrive', 'OneDriveConsumer': 'C:\\Users\\Lenovo\\OneDrive', 'OS': 'Windows_NT', 'Path': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/zenoh_cpp_vendor/lib;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/zenoh_cpp_vendor/bin;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/gz_math_vendor/lib;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/gz_math_vendor/bin;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/gz_utils_vendor/lib;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/gz_utils_vendor/bin;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/rviz_ogre_vendor/lib;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/rviz_ogre_vendor/bin;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/mimick_vendor/lib;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/gz_cmake_vendor/lib;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\opt/gz_cmake_vendor/bin;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\Scripts;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\bin;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default\\Library/mingw-w64/bin;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default\\Library/usr/bin;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default\\Library/bin;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default\\Scripts;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files (x86)\\Windows Kits\\8.1\\Windows Performance Toolkit\\;C:\\Program Files\\dotnet\\;C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR;C:\\Program Files\\nodejs\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\Git\\cmd;C:\\Program Files\\GitHub CLI\\;C:\\Program Files\\WSL\\;C:\\Users\\Lenovo\\.local\\bin;C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\WindowsApps;C:\\msys64\\ucrt64\\bin;C:\\msys64;C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\Lenovo\\AppData\\Roaming\\npm;C:\\Program Files\\nodejs;C:\\Users\\Lenovo\\AppData\\Local\\Python\\bin;C:\\Users\\Lenovo\\AppData\\Local\\pixi\\bin\\;C:\\Users\\Lenovo\\.pixi\\bin;C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim', 'PATHEXT': '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC', 'PIXI_ENVIRONMENT_NAME': 'default', 'PIXI_ENVIRONMENT_PLATFORMS': 'win-64,linux-64', 'PIXI_EXE': 'C:\\Users\\Lenovo\\AppData\\Local\\pixi\\bin\\pixi.exe', 'PIXI_IN_SHELL': '1', 'PIXI_PROJECT_MANIFEST': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\pixi.toml', 'PIXI_PROJECT_NAME': 'pixi_ros2_lyrical', 'PIXI_PROJECT_ROOT': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows', 'PIXI_PROJECT_VERSION': '0.1.0', 'PIXI_PROMPT': '(pixi_ros2_lyrical)', 'PIXI_WORKSPACE_MANIFEST': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\pixi.toml', 'PIXI_WORKSPACE_NAME': 'pixi_ros2_lyrical', 'PIXI_WORKSPACE_ROOT': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows', 'PIXI_WORKSPACE_VERSION': '0.1.0', 'PKG_CONFIG_PATH': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\lib\\pkgconfig', 'PROCESSOR_ARCHITECTURE': 'AMD64', 'PROCESSOR_IDENTIFIER': 'AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD', 'PROCESSOR_LEVEL': '25', 'PROCESSOR_REVISION': '5000', 'ProgramData': 'C:\\ProgramData', 'ProgramFiles': 'C:\\Program Files', 'ProgramFiles(x86)': 'C:\\Program Files (x86)', 'ProgramW6432': 'C:\\Program Files', 'PROMPT': '(pixi_ros2_lyrical) $P$G', 'PSModulePath': 'C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules', 'PUBLIC': 'C:\\Users\\Public', 'PYTHONPATH': 'C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\prefix_override;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default\\Lib\\site-packages\\colcon_core\\task\\python\\colcon_distutils_commands;C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\Lib\\site-packages;C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\Lib\\site-packages', 'QT_QPA_PLATFORM_PLUGIN_PATH': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default\\Library\\lib\\qt6\\plugins\\platforms', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ROS_DISTRO': 'lyrical', 'ROS_DOMAIN_ID': '100', 'ROS_PYTHON_VERSION': '3', 'ROS_VERSION': '2', 'SESSIONNAME': 'Console', 'SSL_CERT_DIR': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default\\Library\\ssl\\certs', 'SSL_CERT_FILE': 'C:\\Users\\Lenovo\\Downloads\\pixi_ws\\ros2-windows\\.pixi\\envs\\default\\Library\\ssl\\cacert.pem', 'SystemDrive': 'C:', 'SystemFolder_Omron': 'C:\\WINDOWS\\SysWOW64\\Omron\\', 'SystemRoot': 'C:\\WINDOWS', 'TEMP': 'C:\\Users\\Lenovo\\AppData\\Local\\Temp', 'TMP': 'C:\\Users\\Lenovo\\AppData\\Local\\Temp', 'USERDOMAIN': 'LAPTOP-0KK1AFKS', 'USERDOMAIN_ROAMINGPROFILE': 'LAPTOP-0KK1AFKS', 'USERNAME': 'Lenovo', 'USERPROFILE': 'C:\\Users\\Lenovo', 'windir': 'C:\\WINDOWS', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:', 'WT_PROFILE_ID': '{0caa0dad-35be-5f56-a8ff-afceeeaa6101}', 'WT_SESSION': 'a9e7868c-1f7c-4c47-877f-08db6c1b45d7', 'XML_CATALOG_FILES': 'file:///C:/Users/Lenovo/Downloads/pixi_ws/ros2-windows/.pixi/envs/default/etc/xml/catalog', '__CONDA_OPENSSL_CERT_DIR_SET': '1', '__CONDA_OPENSSL_CERT_FILE_SET': '1'}, 'shell': False}
+[10.016000] (-) TimerEvent: {}
+[10.125000] (-) TimerEvent: {}
+[10.235000] (-) TimerEvent: {}
+[10.360000] (-) TimerEvent: {}
+[10.469000] (-) TimerEvent: {}
+[10.578000] (-) TimerEvent: {}
+[10.688000] (-) TimerEvent: {}
+[10.797000] (-) TimerEvent: {}
+[10.907000] (-) TimerEvent: {}
+[11.016000] (-) TimerEvent: {}
+[11.125000] (-) TimerEvent: {}
+[11.235000] (-) TimerEvent: {}
+[11.344000] (-) TimerEvent: {}
+[11.453000] (-) TimerEvent: {}
+[11.563000] (-) TimerEvent: {}
+[11.594000] (med_endo_teleop) StdoutLine: {'line': b'running egg_info\r\n'}
+[11.594000] (med_endo_teleop) StdoutLine: {'line': b'creating ..\\..\\build\\med_endo_teleop\\med_endo_teleop.egg-info\r\n'}
+[11.672000] (-) TimerEvent: {}
+[11.688000] (med_endo_teleop) StdoutLine: {'line': b'writing ..\\..\\build\\med_endo_teleop\\med_endo_teleop.egg-info\\PKG-INFO\r\n'}
+[11.688000] (med_endo_teleop) StdoutLine: {'line': b'writing dependency_links to ..\\..\\build\\med_endo_teleop\\med_endo_teleop.egg-info\\dependency_links.txt\r\n'}
+[11.688000] (med_endo_teleop) StdoutLine: {'line': b'writing entry points to ..\\..\\build\\med_endo_teleop\\med_endo_teleop.egg-info\\entry_points.txt\r\n'}
+[11.688000] (med_endo_teleop) StdoutLine: {'line': b'writing requirements to ..\\..\\build\\med_endo_teleop\\med_endo_teleop.egg-info\\requires.txt\r\n'}
+[11.688000] (med_endo_teleop) StdoutLine: {'line': b'writing top-level names to ..\\..\\build\\med_endo_teleop\\med_endo_teleop.egg-info\\top_level.txt\r\n'}
+[11.703000] (med_endo_teleop) StdoutLine: {'line': b"writing manifest file '..\\..\\build\\med_endo_teleop\\med_endo_teleop.egg-info\\SOURCES.txt'\r\n"}
+[11.782000] (-) TimerEvent: {}
+[11.891000] (-) TimerEvent: {}
+[11.907000] (med_endo_teleop) StdoutLine: {'line': b"reading manifest file '..\\..\\build\\med_endo_teleop\\med_endo_teleop.egg-info\\SOURCES.txt'\r\n"}
+[11.907000] (med_endo_teleop) StdoutLine: {'line': b"writing manifest file '..\\..\\build\\med_endo_teleop\\med_endo_teleop.egg-info\\SOURCES.txt'\r\n"}
+[11.907000] (med_endo_teleop) StdoutLine: {'line': b'running build\r\n'}
+[11.907000] (med_endo_teleop) StdoutLine: {'line': b'running build_py\r\n'}
+[11.907000] (med_endo_teleop) StdoutLine: {'line': b'creating C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build\r\n'}
+[11.907000] (med_endo_teleop) StdoutLine: {'line': b'creating C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build\\lib\r\n'}
+[11.907000] (med_endo_teleop) StdoutLine: {'line': b'creating C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build\\lib\\med_endo_teleop\r\n'}
+[11.907000] (med_endo_teleop) StdoutLine: {'line': b'copying med_endo_teleop\\endo_actuator_node.py -> C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build\\lib\\med_endo_teleop\r\n'}
+[11.938000] (med_endo_teleop) StdoutLine: {'line': b'copying med_endo_teleop\\safety_controller.py -> C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build\\lib\\med_endo_teleop\r\n'}
+[11.953000] (med_endo_teleop) StdoutLine: {'line': b'copying med_endo_teleop\\surgeon_console_node.py -> C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build\\lib\\med_endo_teleop\r\n'}
+[11.953000] (med_endo_teleop) StdoutLine: {'line': b'copying med_endo_teleop\\__init__.py -> C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build\\lib\\med_endo_teleop\r\n'}
+[11.969000] (med_endo_teleop) StdoutLine: {'line': b'running install\r\n'}
+[11.969000] (med_endo_teleop) StdoutLine: {'line': b'running install_lib\r\n'}
+[12.000000] (-) TimerEvent: {}
+[12.078000] (med_endo_teleop) StdoutLine: {'line': b'creating C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\Lib\\site-packages\\med_endo_teleop\r\n'}
+[12.078000] (med_endo_teleop) StdoutLine: {'line': b'copying C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build\\lib\\med_endo_teleop\\endo_actuator_node.py -> C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\Lib\\site-packages\\med_endo_teleop\r\n'}
+[12.078000] (med_endo_teleop) StdoutLine: {'line': b'copying C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build\\lib\\med_endo_teleop\\safety_controller.py -> C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\Lib\\site-packages\\med_endo_teleop\r\n'}
+[12.078000] (med_endo_teleop) StdoutLine: {'line': b'copying C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build\\lib\\med_endo_teleop\\surgeon_console_node.py -> C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\Lib\\site-packages\\med_endo_teleop\r\n'}
+[12.094000] (med_endo_teleop) StdoutLine: {'line': b'copying C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\build\\lib\\med_endo_teleop\\__init__.py -> C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\Lib\\site-packages\\med_endo_teleop\r\n'}
+[12.110000] (med_endo_teleop) StdoutLine: {'line': b'byte-compiling C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\Lib\\site-packages\\med_endo_teleop\\endo_actuator_node.py to endo_actuator_node.cpython-312.pyc\r\n'}
+[12.110000] (-) TimerEvent: {}
+[12.110000] (med_endo_teleop) StdoutLine: {'line': b'byte-compiling C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\Lib\\site-packages\\med_endo_teleop\\safety_controller.py to safety_controller.cpython-312.pyc\r\n'}
+[12.125000] (med_endo_teleop) StdoutLine: {'line': b'byte-compiling C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\Lib\\site-packages\\med_endo_teleop\\surgeon_console_node.py to surgeon_console_node.cpython-312.pyc\r\n'}
+[12.125000] (med_endo_teleop) StdoutLine: {'line': b'byte-compiling C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\Lib\\site-packages\\med_endo_teleop\\__init__.py to __init__.cpython-312.pyc\r\n'}
+[12.125000] (med_endo_teleop) StdoutLine: {'line': b'running install_data\r\n'}
+[12.125000] (med_endo_teleop) StdoutLine: {'line': b'creating C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\share\\ament_index\r\n'}
+[12.125000] (med_endo_teleop) StdoutLine: {'line': b'creating C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\share\\ament_index\\resource_index\r\n'}
+[12.125000] (med_endo_teleop) StdoutLine: {'line': b'creating C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\share\\ament_index\\resource_index\\packages\r\n'}
+[12.125000] (med_endo_teleop) StdoutLine: {'line': b'copying resource\\med_endo_teleop -> C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\share\\ament_index\\resource_index\\packages\r\n'}
+[12.141000] (med_endo_teleop) StdoutLine: {'line': b'copying package.xml -> C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\share\\med_endo_teleop\r\n'}
+[12.141000] (med_endo_teleop) StdoutLine: {'line': b'creating C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\share\\med_endo_teleop\\launch\r\n'}
+[12.141000] (med_endo_teleop) StdoutLine: {'line': b'copying launch\\endo_teleop.launch.py -> C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\share\\med_endo_teleop\\launch\r\n'}
+[12.157000] (med_endo_teleop) StdoutLine: {'line': b'running install_egg_info\r\n'}
+[12.219000] (-) TimerEvent: {}
+[12.266000] (med_endo_teleop) StdoutLine: {'line': b'Copying ..\\..\\build\\med_endo_teleop\\med_endo_teleop.egg-info to C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\Lib\\site-packages\\med_endo_teleop-1.0.0-py3.12.egg-info\r\n'}
+[12.328000] (-) TimerEvent: {}
+[12.344000] (med_endo_teleop) StdoutLine: {'line': b'running install_scripts\r\n'}
+[12.438000] (-) TimerEvent: {}
+[12.547000] (-) TimerEvent: {}
+[12.657000] (-) TimerEvent: {}
+[12.766000] (-) TimerEvent: {}
+[12.875000] (-) TimerEvent: {}
+[12.985000] (-) TimerEvent: {}
+[13.047000] (med_endo_teleop) StdoutLine: {'line': b'Installing endo_actuator-script.py script to C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\lib\\med_endo_teleop\r\n'}
+[13.078000] (med_endo_teleop) StdoutLine: {'line': b'Installing endo_actuator.exe script to C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\lib\\med_endo_teleop\r\n'}
+[13.078000] (med_endo_teleop) StdoutLine: {'line': b'Installing surgeon_console-script.py script to C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\lib\\med_endo_teleop\r\n'}
+[13.078000] (med_endo_teleop) StdoutLine: {'line': b'Installing surgeon_console.exe script to C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\install\\lib\\med_endo_teleop\r\n'}
+[13.078000] (med_endo_teleop) StdoutLine: {'line': b"writing list of installed files to 'C:\\Users\\Lenovo\\.gemini\\antigravity\\scratch\\med_endo_teleop_ros2\\build\\med_endo_teleop\\install.log'\r\n"}
+[13.094000] (-) TimerEvent: {}
+[13.203000] (-) TimerEvent: {}
+[13.219000] (med_endo_teleop) CommandEnded: {'returncode': 0}
+[13.313000] (-) TimerEvent: {}
+[13.422000] (-) TimerEvent: {}
+[13.438000] (med_endo_teleop) JobEnded: {'identifier': 'med_endo_teleop', 'rc': 0}
+[13.438000] (-) EventReactorShutdown: {}

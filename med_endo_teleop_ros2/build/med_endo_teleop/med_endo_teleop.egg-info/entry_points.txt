@@ -1,0 +1,3 @@
+[console_scripts]
+endo_actuator = med_endo_teleop.endo_actuator_node:main
+surgeon_console = med_endo_teleop.surgeon_console_node:main

@@ -1,0 +1,27 @@
+[4.844s] Invoking command in 'C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\src\med_endo_teleop': PIXI_PROMPT=(pixi_ros2_lyrical) PYTHONPATH=C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\prefix_override;C:\Users\Lenovo\Downloads\pixi_ws\ros2-windows\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages;%PYTHONPATH% C:\Users\Lenovo\Downloads\pixi_ws\ros2-windows\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ..\..\build\med_endo_teleop build --build-base C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build install --record C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\install.log --single-version-externally-managed install_data
+[7.032s] running egg_info
+[7.157s] writing ..\..\build\med_endo_teleop\med_endo_teleop.egg-info\PKG-INFO
+[7.157s] writing dependency_links to ..\..\build\med_endo_teleop\med_endo_teleop.egg-info\dependency_links.txt
+[7.157s] writing entry points to ..\..\build\med_endo_teleop\med_endo_teleop.egg-info\entry_points.txt
+[7.157s] writing requirements to ..\..\build\med_endo_teleop\med_endo_teleop.egg-info\requires.txt
+[7.157s] writing top-level names to ..\..\build\med_endo_teleop\med_endo_teleop.egg-info\top_level.txt
+[7.391s] reading manifest file '..\..\build\med_endo_teleop\med_endo_teleop.egg-info\SOURCES.txt'
+[7.407s] writing manifest file '..\..\build\med_endo_teleop\med_endo_teleop.egg-info\SOURCES.txt'
+[7.407s] running build
+[7.407s] running build_py
+[7.407s] copying med_endo_teleop\endo_actuator_node.py -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib\med_endo_teleop
+[7.407s] running install
+[7.407s] running install_lib
+[7.532s] copying C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build\lib\med_endo_teleop\endo_actuator_node.py -> C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop
+[7.547s] byte-compiling C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop\endo_actuator_node.py to endo_actuator_node.cpython-312.pyc
+[7.578s] running install_data
+[7.578s] running install_egg_info
+[7.703s] removing 'C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop-1.0.0-py3.12.egg-info' (and everything under it)
+[7.703s] Copying ..\..\build\med_endo_teleop\med_endo_teleop.egg-info to C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages\med_endo_teleop-1.0.0-py3.12.egg-info
+[7.735s] running install_scripts
+[8.438s] Installing endo_actuator-script.py script to C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\lib\med_endo_teleop
+[8.438s] Installing endo_actuator.exe script to C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\lib\med_endo_teleop
+[8.438s] Installing surgeon_console-script.py script to C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\lib\med_endo_teleop
+[8.453s] Installing surgeon_console.exe script to C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\lib\med_endo_teleop
+[8.453s] writing list of installed files to 'C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\install.log'
+[8.578s] Invoked command in 'C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\src\med_endo_teleop' returned '0': PIXI_PROMPT=(pixi_ros2_lyrical) PYTHONPATH=C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\prefix_override;C:\Users\Lenovo\Downloads\pixi_ws\ros2-windows\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\install\Lib\site-packages;%PYTHONPATH% C:\Users\Lenovo\Downloads\pixi_ws\ros2-windows\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ..\..\build\med_endo_teleop build --build-base C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\build install --record C:\Users\Lenovo\.gemini\antigravity\scratch\med_endo_teleop_ros2\build\med_endo_teleop\install.log --single-version-externally-managed install_data
